@@ -1,0 +1,199 @@
+--- GSoC 2024 Organizations by Project Count ---
+
+Rank  | Organization Name                                            | Projects
+--------------------------------------------------------------------------------
+1     | NumFOCUS                                                     | 35
+2     | Python Software Foundation                                   | 30
+3     | INCF                                                         | 27
+4     | Machine Learning for Science (ML4SCI)                        | 26
+5     | Apache Software Foundation                                   | 20
+6     | The Julia Language                                           | 19
+7     | The Linux Foundation                                         | 19
+8     | AOSSIE                                                       | 18
+9     | CERN-HSF                                                     | 17
+10    | rocket.chat                                                  | 17
+11    | Zulip                                                        | 17
+12    | R project for statistical computing                          | 16
+13    | UC OSPO                                                      | 16
+14    | Chromium                                                     | 15
+15    | VideoLAN                                                     | 13
+16    | C2SI                                                         | 12
+17    | LLVM Compiler Infrastructure                                 | 12
+18    | Red Hen Lab                                                  | 12
+19    | CNCF                                                         | 11
+20    | HumanAI                                                      | 11
+21    | Liquid Galaxy project                                        | 11
+22    | National Resource for Network Biology (NRNB)                 | 11
+23    | openSUSE Project                                             | 11
+24    | Sugar Labs                                                   | 11
+25    | The Mifos Initiative                                         | 11
+26    | KDE Community                                                | 10
+27    | OWASP Foundation                                             | 10
+28    | Scala Center                                                 | 10
+29    | BRL-CAD                                                      | 9
+30    | cBioPortal for Cancer Genomics                               | 9
+31    | Open Technologies Alliance - GFOSS                           | 9
+32    | The FreeBSD Project                                          | 9
+33    | The Honeynet Project                                         | 9
+34    | The Rust Foundation                                          | 9
+35    | Wikimedia Foundation                                         | 9
+36    | AsyncAPI                                                     | 8
+37    | CCExtractor Development                                      | 8
+38    | DeepChem                                                     | 8
+39    | GNOME Foundation                                             | 8
+40    | International Catrobat Association                           | 8
+41    | JSON Schema                                                  | 8
+42    | Kubeflow                                                     | 8
+43    | MetaBrainz Foundation Inc                                    | 8
+44    | OpenAstronomy                                                | 8
+45    | OpenVINO Toolkit                                             | 8
+46    | The Palisadoes Foundation                                    | 8
+47    | Debian                                                       | 7
+48    | FFmpeg                                                       | 7
+49    | FOSSology                                                    | 7
+50    | GeomScale                                                    | 7
+51    | GNU Compiler Collection (GCC)                                | 7
+52    | LibreOffice                                                  | 7
+53    | MetaCall                                                     | 7
+54    | Oppia Foundation                                             | 7
+55    | OSGeo (Open Source Geospatial Foundation)                    | 7
+56    | Blender Foundation                                           | 6
+57    | Drupal Association                                           | 6
+58    | Free and Open Source Silicon Foundation                      | 6
+59    | freifunk                                                     | 6
+60    | IOOS                                                         | 6
+61    | mlpack                                                       | 6
+62    | OpenMRS                                                      | 6
+63    | SageMath                                                     | 6
+64    | CGAL Project                                                 | 5
+65    | CircuitVerse.org                                             | 5
+66    | DBpedia                                                      | 5
+67    | Department of Biomedical Informatics, Emory University       | 5
+68    | Eclipse Foundation                                           | 5
+69    | FOSSASIA                                                     | 5
+70    | Global Alliance for Genomics and Health                      | 5
+71    | Haiku                                                        | 5
+72    | Invesalius                                                   | 5
+73    | JdeRobot                                                     | 5
+74    | Jenkins                                                      | 5
+75    | MIT App Inventor                                             | 5
+76    | Open Robotics                                                | 5
+77    | Open Transit Software Foundation                             | 5
+78    | OpenCV                                                       | 5
+79    | OpenELIS Global                                              | 5
+80    | PostgreSQL                                                   | 5
+81    | RTEMS Project                                                | 5
+82    | sktime                                                       | 5
+83    | SymPy                                                        | 5
+84    | AboutCode                                                    | 4
+85    | Alaska                                                       | 4
+86    | ArduPilot                                                    | 4
+87    | CHIPS Alliance                                               | 4
+88    | City of Boston                                               | 4
+89    | Dart                                                         | 4
+90    | Data for the Common Good                                     | 4
+91    | Django Software Foundation                                   | 4
+92    | gprMax                                                       | 4
+93    | GRAME                                                        | 4
+94    | Haskell.org                                                  | 4
+95    | Internet Health Report                                       | 4
+96    | Jitsi                                                        | 4
+97    | Joplin                                                       | 4
+98    | Kotlin Foundation                                            | 4
+99    | LabLua                                                       | 4
+100   | LAPPIS                                                       | 4
+101   | Learning Equality                                            | 4
+102   | LibreCube Initiative                                         | 4
+103   | MariaDB                                                      | 4
+104   | Open Climate Fix                                             | 4
+105   | Open Science Initiative for Perfusion Imaging                | 4
+106   | OpenStreetMap                                                | 4
+107   | PEcAn Project                                                | 4
+108   | Purr Data                                                    | 4
+109   | Scalable Parallel Computing Laboratory                       | 4
+110   | stdlib                                                       | 4
+111   | Ste||ar group                                                | 4
+112   | Submitty                                                     | 4
+113   | Swift                                                        | 4
+114   | The NetBSD Foundation                                        | 4
+115   | The P4 Language Consortium                                   | 4
+116   | Unikraft                                                     | 4
+117   | Zendalona                                                    | 4
+118   | Accord Project                                               | 3
+119   | AnkiDroid                                                    | 3
+120   | Apertium                                                     | 3
+121   | BeagleBoard.org                                              | 3
+122   | caMicroscope                                                 | 3
+123   | Ceph                                                         | 3
+124   | checkstyle                                                   | 3
+125   | Creative Commons                                             | 3
+126   | CRIU                                                         | 3
+127   | Fortran-lang                                                 | 3
+128   | Git                                                          | 3
+129   | GNSS-SDR                                                     | 3
+130   | GNU Image Manipulation Program                               | 3
+131   | GNU Project                                                  | 3
+132   | Graphite                                                     | 3
+133   | Inkscape                                                     | 3
+134   | JabRef e.V.                                                  | 3
+135   | Keploy                                                       | 3
+136   | Kiwix                                                        | 3
+137   | MDAnalysis                                                   | 3
+138   | Micro Electronics Research Lab - UITU                        | 3
+139   | MoveIt                                                       | 3
+140   | Neutralinojs                                                 | 3
+141   | NixOS Foundation                                             | 3
+142   | Open Chromosome Collective                                   | 3
+143   | Open HealthCare Network                                      | 3
+144   | Plone Foundation                                             | 3
+145   | Polypheny                                                    | 3
+146   | Project Mesa                                                 | 3
+147   | Prometheus-Operator                                          | 3
+148   | Robolectric                                                  | 3
+149   | Software and Computational Systems Lab at LMU Munich         | 3
+150   | Stichting SU2                                                | 3
+151   | TARDIS RT Collaboration                                      | 3
+152   | The JPF team                                                 | 3
+153   | The ns-3 Network Simulator Project                           | 3
+154   | Unicode, Inc.                                                | 3
+155   | Uramaki LAB                                                  | 3
+156   | Waycrate                                                     | 3
+157   | webpack                                                      | 3
+158   | Wellcome Sanger Tree of Life                                 | 3
+159   | 52°North Spatial Information Research GmbH                   | 2
+160   | AFLplusplus                                                  | 2
+161   | CloudCV                                                      | 2
+162   | CVAT                                                         | 2
+163   | eunomia-bpf                                                  | 2
+164   | GNU Octave                                                   | 2
+165   | GNU Radio                                                    | 2
+166   | Internet Archive                                             | 2
+167   | KolibriOS Project Team                                       | 2
+168   | KubeVirt                                                     | 2
+169   | libssh                                                       | 2
+170   | libvirt                                                      | 2
+171   | Mautic                                                       | 2
+172   | Mixxx                                                        | 2
+173   | MuseScore                                                    | 2
+174   | Nightwatch.js                                                | 2
+175   | omegaUp                                                      | 2
+176   | Organic Maps                                                 | 2
+177   | QC-Devs                                                      | 2
+178   | ScummVM                                                      | 2
+179   | Synfig                                                       | 2
+180   | The ENIGMA Team                                              | 2
+181   | Wagtail                                                      | 2
+182   | API Dash                                                     | 1
+183   | DatenLord                                                    | 1
+184   | Electron                                                     | 1
+185   | FLARE                                                        | 1
+186   | FreeCAD                                                      | 1
+187   | MBDyn                                                        | 1
+188   | Open Chemistry                                               | 1
+189   | OpenRefine                                                   | 1
+190   | OpenWISP                                                     | 1
+191   | Rizin                                                        | 1
+192   | Stratosphere Laboratory, Czech Technical University in Prague | 1
+193   | XMPP Standards Foundation                                    | 1
+194   | FreeType                                                     | 0
+195   | Postman                                                      | 0

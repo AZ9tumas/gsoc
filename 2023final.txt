@@ -1,0 +1,1932 @@
+--- Analyzing GSoC 2023 Projects ---
+
+Project Title: Support exponential sampling from the space of steady states of a metabolic network
+Organization: GeomScale
+Matched Categories: Ai
+Required Skill Set: python, c++, r, jupyter, github-actions
+----------------------------------------
+Project Title: Memory allocation in facet redundancy removal in dingo
+Organization: GeomScale
+Matched Categories: Ai
+Required Skill Set: python, c++, r, jupyter, github-actions
+----------------------------------------
+Project Title: Move R Interface of Volesti to a New Repository
+Organization: GeomScale
+Matched Categories: Ai
+Required Skill Set: python, c++, r, jupyter, github-actions
+----------------------------------------
+Project Title: UI tool for fetching online content
+Organization: FreeCAD
+Matched Categories: Ai
+Required Skill Set: python, c++, qt, OpenCASCADE, OpenInventor
+----------------------------------------
+Project Title: Upgrade the documentation system to git-based system
+Organization: FreeCAD
+Matched Categories: Ai
+Required Skill Set: python, c++, qt, OpenCASCADE, OpenInventor
+----------------------------------------
+Project Title: Unified Measurement Facility
+Organization: FreeCAD
+Matched Categories: Dl, Ai
+Required Skill Set: python, c++, qt, OpenCASCADE, OpenInventor
+----------------------------------------
+Project Title: On-machine Inspection for FreeCAD
+Organization: FreeCAD
+Matched Categories: Ai
+Required Skill Set: python, c++, qt, OpenCASCADE, OpenInventor
+----------------------------------------
+Project Title: Improved Continuous Integration for Reactome
+Organization: Open Genome Informatics
+Matched Categories: Ai
+Required Skill Set: python, react, r-project, graph, angular
+----------------------------------------
+Project Title: Support for OpenSSH connection multiplexing
+Organization: libssh
+Matched Categories: Ai
+Required Skill Set: c, ci, ssh
+----------------------------------------
+Project Title: Async SFTP Client
+Organization: libssh
+Matched Categories: Ai
+Required Skill Set: c, ci, ssh
+----------------------------------------
+Project Title: Make GNOME platform demos and create offline documentation viewer for Workbench
+Organization: GNOME Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, rust, gtk, Flatpak
+----------------------------------------
+Project Title: Rust and GTK 4 Bustle Rewrite
+Organization: GNOME Foundation
+Matched Categories: Dl, Ai
+Required Skill Set: c, linux, rust, gtk, Flatpak
+----------------------------------------
+Project Title: Create a New “System” panel in GNOME Settings
+Organization: GNOME Foundation
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: c, linux, rust, gtk, Flatpak
+----------------------------------------
+Project Title: Implement backlog search in Polari IRC client
+Organization: GNOME Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, rust, gtk, Flatpak
+----------------------------------------
+Project Title: Integrate GNOME Network Displays features into GNOME Settings
+Organization: GNOME Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, rust, gtk, Flatpak
+----------------------------------------
+Project Title: GNOME Crosswords Anagram Support
+Organization: GNOME Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, rust, gtk, Flatpak
+----------------------------------------
+Project Title: Make GNOME Platform Demos for Workbench
+Organization: GNOME Foundation
+Matched Categories: Dl, Ai
+Required Skill Set: c, linux, rust, gtk, Flatpak
+----------------------------------------
+Project Title: Add Acrostic Puzzles to GNOME Crosswords
+Organization: GNOME Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, rust, gtk, Flatpak
+----------------------------------------
+Project Title: Flatpak synching between machines
+Organization: GNOME Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, rust, gtk, Flatpak
+----------------------------------------
+Project Title: Mantis Connection Monitor
+Organization: Mantis
+Matched Categories: Ai
+Required Skill Set: java, Rxjava, Akka, Netty
+----------------------------------------
+Project Title: Obstacle Avoidance for Autonomous Driving in CARLA Using Segmentation Deep Learning Models
+Organization: JdeRobot
+Matched Categories: Deep learning, Ai, Artificial intelligence
+Required Skill Set: python, ros, gazebo, opencv, tensorflow
+----------------------------------------
+Project Title: Robotics Academy: Migration to ROS2 Humble
+Organization: JdeRobot
+Matched Categories: Ai, Artificial intelligence
+Required Skill Set: python, ros, gazebo, opencv, tensorflow
+----------------------------------------
+Project Title: Cross-Platform Robotics Learning Made Easy
+Organization: JdeRobot
+Matched Categories: Ai, Artificial intelligence
+Required Skill Set: python, ros, gazebo, opencv, tensorflow
+----------------------------------------
+Project Title: Dockerization of Visual Circuit
+Organization: JdeRobot
+Matched Categories: Ml, Ai, Artificial intelligence
+Required Skill Set: python, ros, gazebo, opencv, tensorflow
+----------------------------------------
+Project Title: The Tor Network Status API
+Organization: The Tor Project
+Matched Categories: Ai
+Required Skill Set: c, python, web, rust
+----------------------------------------
+Project Title: eRPC : An efficient Relay Partition Checker
+Organization: The Tor Project
+Matched Categories: Ai
+Required Skill Set: c, python, web, rust
+----------------------------------------
+Project Title: Arti API exploration to build example tools
+Organization: The Tor Project
+Matched Categories: Ai
+Required Skill Set: c, python, web, rust
+----------------------------------------
+Project Title: Tor’s SnowFlake: Revitalising Snowflake's Landing Page for a Better User Experience
+Organization: The Tor Project
+Matched Categories: Dl, Ai
+Required Skill Set: c, python, web, rust
+----------------------------------------
+Project Title: Eclipse 4diac IDE User Interface Quality Improvement Through Automated Testing
+Organization: Eclipse Foundation
+Matched Categories: Ai
+Required Skill Set: java, che, deeplearning, eclipsejavaide, jakartaee
+----------------------------------------
+Project Title: Upgrading Eclipse Cargo Tracker to Jakarta EE 10 and Payara 6
+Organization: Eclipse Foundation
+Matched Categories: Ai
+Required Skill Set: java, che, deeplearning, eclipsejavaide, jakartaee
+----------------------------------------
+Project Title: Eclipse 4diac: Modeling Implicit Assumptions within IEC 61499 Software
+Organization: Eclipse Foundation
+Matched Categories: Ai
+Required Skill Set: java, che, deeplearning, eclipsejavaide, jakartaee
+----------------------------------------
+Project Title: Improve JKube user experience
+Organization: Eclipse Foundation
+Matched Categories: Ai
+Required Skill Set: java, che, deeplearning, eclipsejavaide, jakartaee
+----------------------------------------
+Project Title: Eclipse Vert.x client for Apache Pinot
+Organization: Eclipse Foundation
+Matched Categories: Ai
+Required Skill Set: java, che, deeplearning, eclipsejavaide, jakartaee
+----------------------------------------
+Project Title: Eclipse Cargo Tracker: Improve Visual Appeal and User Experience
+Organization: Eclipse Foundation
+Matched Categories: Ai
+Required Skill Set: java, che, deeplearning, eclipsejavaide, jakartaee
+----------------------------------------
+Project Title: pg_adviser / index_adviser: Recommend Potentially Useful Indexes
+Organization: PostgreSQL
+Matched Categories: Ai
+Required Skill Set: c, python, postgresql, javascript, sql
+----------------------------------------
+Project Title: Develop Performance Farm Benchmarks and Website (2023)
+Organization: PostgreSQL
+Matched Categories: Ai
+Required Skill Set: c, python, postgresql, javascript, sql
+----------------------------------------
+Project Title: pgmoneta: Native Backup
+Organization: PostgreSQL
+Matched Categories: Ai
+Required Skill Set: c, python, postgresql, javascript, sql
+----------------------------------------
+Project Title: Postgres Extension Tutorial / Quick Start
+Organization: PostgreSQL
+Matched Categories: Ai
+Required Skill Set: c, python, postgresql, javascript, sql
+----------------------------------------
+Project Title: pgagroal: simple vault implemention
+Organization: PostgreSQL
+Matched Categories: Ai
+Required Skill Set: c, python, postgresql, javascript, sql
+----------------------------------------
+Project Title: Rewriting the pg_chameleon SQL library
+Organization: PostgreSQL
+Matched Categories: Dl
+Required Skill Set: c, python, postgresql, javascript, sql
+----------------------------------------
+Project Title: pg_statviz: Time Series Analysis & Visualization of Statistics
+Organization: PostgreSQL
+Matched Categories: Ai
+Required Skill Set: c, python, postgresql, javascript, sql
+----------------------------------------
+Project Title: Improving PostgreSQL Version Support for pgexporter
+Organization: PostgreSQL
+Matched Categories: Ai
+Required Skill Set: c, python, postgresql, javascript, sql
+----------------------------------------
+Project Title: Increase Code Coverage to the DRM core helpers
+Organization: X.Org Foundation
+Matched Categories: Ai
+Required Skill Set: opengl, vulkan, x11, wayland, DRM
+----------------------------------------
+Project Title: Port the Valve Infra to Raspberry Pis
+Organization: X.Org Foundation
+Matched Categories: Ai
+Required Skill Set: opengl, vulkan, x11, wayland, DRM
+----------------------------------------
+Project Title: YCbCr Support for the Nouveau Vulkan Driver
+Organization: X.Org Foundation
+Matched Categories: Ai
+Required Skill Set: opengl, vulkan, x11, wayland, DRM
+----------------------------------------
+Project Title: wlroots presentation scheduling
+Organization: X.Org Foundation
+Matched Categories: Dl, Ai
+Required Skill Set: opengl, vulkan, x11, wayland, DRM
+----------------------------------------
+Project Title: Extend the Cppyy support in Numba
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Deep Autoencoders for Scientific Data Compression
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: MCnet/LHAPDF - Test Suite and Coverage for Parton Density Calculations
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Geant4-FastSim: Transformer-based architecture for fast shower simulation
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Improve automatic differentiation of object-oriented paradigms using Clad
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Extend and improve the CERNBox Notifications platform
+Organization: CERN-HSF
+Matched Categories: Machine learning, Dl, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Belle II Event Display with Phoenix
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Graph Construction for Charged Particle Tracking using Point Cloud Networks
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Estimating the energy cost of scientific software
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Leverage Spark Connect for interactive data analysis in Jupyter Notebooks
+Organization: CERN-HSF
+Matched Categories: Machine learning, Dl, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: ROOT - TMVA SOFIE Developments - Inference Code Generation for Deep Learning models
+Organization: CERN-HSF
+Matched Categories: Machine learning, Deep learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Enable cross-talk between Python and C++ kernels in xeus-clang-REPL by using Cppyy
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Improving the sense of scale and navigation in high energy physics event visualization
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Real-time lossless data compression for the FASER experiment
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ml, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Implement vector mode in forward mode automatic differentiation in Clad
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: RooFit - Pythonic interaction with the RooWorkspace
+Organization: CERN-HSF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, c/c++, data analysis, artificial intelligence, container orchestration
+----------------------------------------
+Project Title: Refactor frontend-markdown processor using an extensible CommonMark parser
+Organization: Zulip
+Matched Categories: Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Add chunk file upload support and enhance Import/Export exprience
+Organization: Zulip
+Matched Categories: Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Improve the UI and Visual design of Zulip
+Organization: Zulip
+Matched Categories: Dl, Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Migrating Zulip's JavaScript Codebase to TypeScript
+Organization: Zulip
+Matched Categories: Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Migrate JavaScript Codebase to TypeScript
+Organization: Zulip
+Matched Categories: Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Cluster of Priority Features (Focused around User Profile, Compose Box, and Stream Settings)
+Organization: Zulip
+Matched Categories: Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Cluster of priority features (Focused around topics and notifications (messages) areas)
+Organization: Zulip
+Matched Categories: Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: TypeScript Migration and UI/Integrations Improvements
+Organization: Zulip
+Matched Categories: Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Improving and adding features of Zulip Terminal
+Organization: Zulip
+Matched Categories: Dl
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Migration to user groups for permissions.
+Organization: Zulip
+Matched Categories: Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Improving Zulip Terminal
+Organization: Zulip
+Matched Categories: Ai
+Required Skill Set: python, django, css, typescript, electron
+----------------------------------------
+Project Title: Image feature and classification database
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: 1.1 Integrate Zenodo API with The Virtual Brain
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Idea 22.3 - Abhishek Tiwari - Code editor support for Brian model equations
+Organization: INCF
+Matched Categories: Machine learning, Ml, Dl, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Adding new workers and resource management to new dataflow engine written in Python: Pydra
+Organization: INCF
+Matched Categories: Machine learning, Dl, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Technical Improvements to enhance the usability of The Turing Way chapters by different user groups
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Impact visualization portal for global neuro-informatics community
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: GSoC 2023 Project Idea 2.2 Generalize parameter optimization routines
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: NWB File Compatibility Testing and Summary Generation via Docker
+Organization: INCF
+Matched Categories: Machine learning, Ml, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Optimization of the computations of HOIs and integration in the Frites python package
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Integration of Automated Model Testing and Parameter Fitting Tools for Neuroscience Applications.
+Organization: INCF
+Matched Categories: Machine learning, Ml, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: 3.1 D-GNNs: developing DevoGraph for computational developmental biology - Himanshu
+Organization: INCF
+Matched Categories: Machine learning, Ai, Gans
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Replicating Auditory Steady-State Response (ASSR) in an auditory cortex model. Project idea 9.1
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: A Social web tool to facilitate rating and commenting on research reports
+Organization: INCF
+Matched Categories: Machine learning, Dl, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Project 7.1: Working on Implementing CSV Data Browser and Querying Component
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: 7.2 Working on improving graphical interface and user experience on AnalySim
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Exploring Open Source Sustainability via Agent based Modelling and Reinforcement learning
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Develop IO Routines for HNN-core outputs
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Improving LORIS data platform
+Organization: INCF
+Matched Categories: Machine learning, Dl, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Efficient app-based measurement of visual functions in infants and young children
+Organization: INCF
+Matched Categories: Machine learning, Deep learning, Dl, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Improving Automatic Reviewer Assignment using  Large Language Models For NBDT Journal
+Organization: INCF
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Advancements in 3D Cellular Microscopy Imaging Through Fine-Tuned CellSAM and DevoNet Models
+Organization: INCF
+Matched Categories: Machine learning, Ml, Ai
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: 4.2 Virtual Reality for Distributed Research (Orthogonal Research and Education Lab) (175 h)
+Organization: INCF
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, javascript, java, c++, gpu
+----------------------------------------
+Project Title: Chromium Accessibility Performance
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Casting Local Media
+Organization: Chromium
+Matched Categories: Ml
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Improving Performance API Code Health
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Chrome System Audio Mirroring on macOS and Linux
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Enhance chrome://policy page
+Organization: Chromium
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Adding Codecs & Improving UI for squoosh.app
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Enable & Improve Multi Display Chrome Testing Capabilities
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Automate testing of stylus touch pen
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Implement JS filesystem bridge layer for Emscripten
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Enhancing Web Development on Chromium: Accessibility Improvement in Chromium DevTools
+Organization: Chromium
+Matched Categories: Web development, Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Improve AR/VR experience on Web
+Organization: Chromium
+Matched Categories: Ml
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Enhancing Media Privacy in Chromium's Incognito Mode
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Improving INP Metric by Exposing InteractionId to a Wider Range of Events
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Integrate references into ChromeStatus.com
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Chromium GSoC Proposal: Test History for wpt.fyi
+Organization: Chromium
+Matched Categories: Ml
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Migrate mv2 samples to mv3 and increase API coverage
+Organization: Chromium
+Matched Categories: Ml
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Resource Initiator Reporting
+Organization: Chromium
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, c++, git
+----------------------------------------
+Project Title: Implement Playlist Demux Module in Rust
+Organization: VideoLAN
+Matched Categories: Ai
+Required Skill Set: c, c++, qt, assembly, video
+----------------------------------------
+Project Title: VLC iOS UI Revamp
+Organization: VideoLAN
+Matched Categories: Ai
+Required Skill Set: c, c++, qt, assembly, video
+----------------------------------------
+Project Title: Thumbnail preview when seeking
+Organization: VideoLAN
+Matched Categories: Ai
+Required Skill Set: c, c++, qt, assembly, video
+----------------------------------------
+Project Title: Rewrite some C modules in Rust
+Organization: VideoLAN
+Matched Categories: Dl, Ai
+Required Skill Set: c, c++, qt, assembly, video
+----------------------------------------
+Project Title: Pydata/Sparse: Merge lattices to enable C++  compile-time dispatch of sparse ndarrays
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Chirag's Proposal for Borg Collective
+Organization: Python Software Foundation
+Matched Categories: Dl, Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Borg Collective: Add beginner-friendly features and enhance the capabilities of Vorta & Borgmatic.
+Organization: Python Software Foundation
+Matched Categories: Dl, Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: GNU Mailman: Improved User Experience
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: FURY: Update UI widget + Explore new UI Framework
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: PyAfipWs windows automation and packaging
+Organization: Python Software Foundation
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Xbitinfo: Distinguishing real and artificial information
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Implementing a KDE API inside FURY with GPU based processing
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Mission Support System : Implement a SAML 2.0 service provider (SP) into mscolab
+Organization: Python Software Foundation
+Matched Categories: Ml
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: cve-bin-tool: Add GitHub Action including fancy reporting and triage integration
+Organization: Python Software Foundation
+Matched Categories: Ml
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Python Bindings for d-SEAMS under the PSF
+Organization: Python Software Foundation
+Matched Categories: Ml
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Eye-tracking data support in MNE-Python
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: DIPY: Correlation Tensor Magnetic Resonance Imaging
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Mission Support System(MSS) : UI-improvements
+Organization: Python Software Foundation
+Matched Categories: Dl, Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: FURY: SDF-based uncertainty representation for dMRI glyphs
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Generate Synthetic MRI Data
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: LPython: Implementing advanced data structures
+Organization: Python Software Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, c++, SBOM
+----------------------------------------
+Project Title: Implement the Feature to Create and Manage VPNs in Cockpit
+Organization: Cockpit Project
+Matched Categories: Dl, Ai
+Required Skill Set: python, javascript, react
+----------------------------------------
+Project Title: Support OpenMetrics _created timestamp in Prometheus
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Add Support for SQL Database Storage in CurveBS
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Enhancements for Dockerfiles
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Dataplane migration for Apache Kafka communications: Leveraging Java19’s Project Loom.
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Kubebuilder phase 2 plugin
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Jaeger: Make ClickHouse a core storage backend
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: GitHub Actions for KubeArmor
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Conmon-rs support for podman
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Streamlined OpenFeature Enhancement Proposal Process
+Organization: CNCF
+Matched Categories: Ml, Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Timeframe for Metrics
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Falco: Web IDE for Security Rules with WebAssembly
+Organization: CNCF
+Matched Categories: Dl, Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Kubectl plugin for Armada
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Prototyping Support for Content Addressable Systems like IPFS in TUF
+Organization: CNCF
+Matched Categories: Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: IDE Plugins for editing vela applications
+Organization: CNCF
+Matched Categories: Ml, Ai
+Required Skill Set: prometheus, kubernetes, OpenTelemetry, envoy
+----------------------------------------
+Project Title: Debug information handling improvements
+Organization: Rizin
+Matched Categories: Dl, Ai
+Required Skill Set: c, python, go, c++, qt
+----------------------------------------
+Project Title: Enhancing the VSCode Developer Experience
+Organization: Unikraft
+Matched Categories: Ai
+Required Skill Set: c, xen, golang, kvm, assembly language
+----------------------------------------
+Project Title: Expanding binary compatibility mode
+Organization: Unikraft
+Matched Categories: Ai
+Required Skill Set: c, xen, golang, kvm, assembly language
+----------------------------------------
+Project Title: Arm CCA Support for Unikraft
+Organization: Unikraft
+Matched Categories: Ai
+Required Skill Set: c, xen, golang, kvm, assembly language
+----------------------------------------
+Project Title: VPN Support Project
+Organization: Haiku
+Matched Categories: Ai
+Required Skill Set: c++, posix, unix
+----------------------------------------
+Project Title: .NET Developer Platform port for Haiku
+Organization: Haiku
+Matched Categories: Ai
+Required Skill Set: c++, posix, unix
+----------------------------------------
+Project Title: Improving Icon-O-Matic
+Organization: Haiku
+Matched Categories: Ai
+Required Skill Set: c++, posix, unix
+----------------------------------------
+Project Title: Automate Cytoscape.js release process using GitHub Actions
+Organization: National Resource for Network Biology (NRNB)
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: python, javascript, java, xml, r
+----------------------------------------
+Project Title: Development of a Cytoscape App for microbe-microbe association networks
+Organization: National Resource for Network Biology (NRNB)
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, xml, r
+----------------------------------------
+Project Title: Generate Example Dataset for PyTorch Geometric Based on Pathway Commons and Prototype
+Organization: National Resource for Network Biology (NRNB)
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, xml, r
+----------------------------------------
+Project Title: Supporting Pathway Commons and ssGSEA in clusterProfiler
+Organization: National Resource for Network Biology (NRNB)
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, xml, r
+----------------------------------------
+Project Title: Develop new features for Cytoscape App-cyPlot
+Organization: National Resource for Network Biology (NRNB)
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, xml, r
+----------------------------------------
+Project Title: Setting up the CI/CD Pipeline using Github Actions on GraphSpace
+Organization: National Resource for Network Biology (NRNB)
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, xml, r
+----------------------------------------
+Project Title: Convert CellBox Tensorflow code to Pytorch
+Organization: National Resource for Network Biology (NRNB)
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, xml, r
+----------------------------------------
+Project Title: Implement a R Shiny module for Network Analysis in CellMinerCDB
+Organization: National Resource for Network Biology (NRNB)
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, xml, r
+----------------------------------------
+Project Title: Wiki Education Dashboard: Refactoring and upgrading React
+Organization: Wikimedia Foundation
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, html, php, css
+----------------------------------------
+Project Title: GSoC 2023 Proposal: Wiki farm support for Canasta
+Organization: Wikimedia Foundation
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, html, php, css
+----------------------------------------
+Project Title: End-to-end test coverage for Abstract Wikipedia's Wikifunctions
+Organization: Wikimedia Foundation
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, html, php, css
+----------------------------------------
+Project Title: VideoCutTool: Improve the functionality of VideoCutTool
+Organization: Wikimedia Foundation
+Matched Categories: Ml
+Required Skill Set: python, javascript, html, php, css
+----------------------------------------
+Project Title: Commons Android app: Make upload more reliable
+Organization: Wikimedia Foundation
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, html, php, css
+----------------------------------------
+Project Title: Adding a menu to Scribe-iOS application and expanding keyboard languages
+Organization: Wikimedia Foundation
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, html, php, css
+----------------------------------------
+Project Title: Improve Programs & Events Dashboard UX for Article Scoped Programs
+Organization: Wikimedia Foundation
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, html, php, css
+----------------------------------------
+Project Title: [GSOC 2023 - Proposal] Improve the functionality of VideoCutTool
+Organization: Wikimedia Foundation
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, html, php, css
+----------------------------------------
+Project Title: GSoC 2023 Proposal: Wikidocumentaries to import images from the web to Structured Data on Commons
+Organization: Wikimedia Foundation
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: python, javascript, html, php, css
+----------------------------------------
+Project Title: Linux Syscalls: A Tale of Two Binaries
+Organization: The NetBSD Foundation
+Matched Categories: Ai
+Required Skill Set: c, shell script, make, unix, bsd
+----------------------------------------
+Project Title: QT Widgets Improvements
+Organization: GNU Radio
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: python, c++, qt, simd
+----------------------------------------
+Project Title: Jax Support in DocArray v2
+Organization: Jina AI
+Matched Categories: Machine learning, Deep learning, Ml, Ai
+Required Skill Set: python, machine learning, microservices, data science, Multimodel AI
+----------------------------------------
+Project Title: A sandboxing tool for virtiofsd
+Organization: QEMU
+Matched Categories: Dl, Ai
+Required Skill Set: c, python, linux, rust
+----------------------------------------
+Project Title: Add virtio-net Control Virtqueue state restore support
+Organization: QEMU
+Matched Categories: Ai
+Required Skill Set: c, python, linux, rust
+----------------------------------------
+Project Title: Improving FreeBSD User Emulation of the Armv7 Architecture
+Organization: QEMU
+Matched Categories: Ai
+Required Skill Set: c, python, linux, rust
+----------------------------------------
+Project Title: Rust bindings for libnbd
+Organization: QEMU
+Matched Categories: Ai
+Required Skill Set: c, python, linux, rust
+----------------------------------------
+Project Title: Rendering Performance Optimization
+Organization: Synfig
+Matched Categories: Ai
+Required Skill Set: python, c++, gtk, gtkmm
+----------------------------------------
+Project Title: Select Tool and UI Enhancements
+Organization: Synfig
+Matched Categories: Dl, Ai
+Required Skill Set: python, c++, gtk, gtkmm
+----------------------------------------
+Project Title: Industrial meter reading with OpenVINO
+Organization: OpenVINO Toolkit
+Matched Categories: Machine learning, Deep learning, Ml, Ai
+Required Skill Set: python, c++, x86
+----------------------------------------
+Project Title: Add ensembling methods for tiling to Anomalib
+Organization: OpenVINO Toolkit
+Matched Categories: Machine learning, Deep learning, Ai
+Required Skill Set: python, c++, x86
+----------------------------------------
+Project Title: Anomaly Segmentation Metrics for anomalib
+Organization: OpenVINO Toolkit
+Matched Categories: Machine learning, Deep learning, Ai
+Required Skill Set: python, c++, x86
+----------------------------------------
+Project Title: Add OpenVINO support to John Snow Labs Spark NLP
+Organization: OpenVINO Toolkit
+Matched Categories: Machine learning, Deep learning, Ml, Ai
+Required Skill Set: python, c++, x86
+----------------------------------------
+Project Title: Showcase performance of PyTorch Image Models (Timm) with OpenVINO
+Organization: OpenVINO Toolkit
+Matched Categories: Machine learning, Deep learning, Ai
+Required Skill Set: python, c++, x86
+----------------------------------------
+Project Title: Android Auto
+Organization: Organic Maps
+Matched Categories: Ai
+Required Skill Set: android, java, c++, ios, OpenStreetMap
+----------------------------------------
+Project Title: Wikipedia Dump Extractor
+Organization: Organic Maps
+Matched Categories: Ml, Ai
+Required Skill Set: android, java, c++, ios, OpenStreetMap
+----------------------------------------
+Project Title: Improve Styling System
+Organization: Organic Maps
+Matched Categories: Ai
+Required Skill Set: android, java, c++, ios, OpenStreetMap
+----------------------------------------
+Project Title: Inner Boundary Velocity Solver
+Organization: TARDIS RT Collaboration
+Matched Categories: Ai
+Required Skill Set: python, numba, numpy, jupyter, pandas
+----------------------------------------
+Project Title: STARDIS Parallelization and GPU
+Organization: TARDIS RT Collaboration
+Matched Categories: Ai
+Required Skill Set: python, numba, numpy, jupyter, pandas
+----------------------------------------
+Project Title: Having Versioned Atomic Data Repositories
+Organization: TARDIS RT Collaboration
+Matched Categories: Ai
+Required Skill Set: python, numba, numpy, jupyter, pandas
+----------------------------------------
+Project Title: Import and Store NNDC Deposition Data
+Organization: TARDIS RT Collaboration
+Matched Categories: Dl, Ai
+Required Skill Set: python, numba, numpy, jupyter, pandas
+----------------------------------------
+Project Title: STARDIS Parallelization and GPU with Numba, C/C++ Extensions, and CUDA
+Organization: TARDIS RT Collaboration
+Matched Categories: Dl, Ai
+Required Skill Set: python, numba, numpy, jupyter, pandas
+----------------------------------------
+Project Title: Completing Vue.js Simulator: Integration and Transition to TypeScript
+Organization: CircuitVerse.org
+Matched Categories: Ai
+Required Skill Set: javascript, rails, canvas
+----------------------------------------
+Project Title: Simulator Stability Improvements
+Organization: CircuitVerse.org
+Matched Categories: Ai
+Required Skill Set: javascript, rails, canvas
+----------------------------------------
+Project Title: Improve the development experience
+Organization: CircuitVerse.org
+Matched Categories: Ml, Ai
+Required Skill Set: javascript, rails, canvas
+----------------------------------------
+Project Title: Improve deployment infrastructure & experience with 12 factor
+Organization: CircuitVerse.org
+Matched Categories: Ai
+Required Skill Set: javascript, rails, canvas
+----------------------------------------
+Project Title: Enviromage
+Organization: Drupal Association
+Matched Categories: Ml, Ai
+Required Skill Set: mysql, javascript, html, php, symfony
+----------------------------------------
+Project Title: GSOC LMS Portal for Drupal
+Organization: Drupal Association
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: mysql, javascript, html, php, symfony
+----------------------------------------
+Project Title: Chatbot Interface for Drupal Documentation and Contributor Onboarding
+Organization: Drupal Association
+Matched Categories: Ml, Dl
+Required Skill Set: mysql, javascript, html, php, symfony
+----------------------------------------
+Project Title: Refactoring Staggering Drupal CSS Codebase
+Organization: Drupal Association
+Matched Categories: Web development, Ml, Dl, Ai
+Required Skill Set: mysql, javascript, html, php, symfony
+----------------------------------------
+Project Title: Coreboot POST code cleanup
+Organization: coreboot
+Matched Categories: Dl, Ai
+Required Skill Set: c, assembly, arm, x86
+----------------------------------------
+Project Title: Kiwix-Desktop library rework
+Organization: Kiwix
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: python, perl, c++, nodejs, kotlin
+----------------------------------------
+Project Title: Implement a user-friendly Web UI for Nautilus
+Organization: Kiwix
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: python, perl, c++, nodejs, kotlin
+----------------------------------------
+Project Title: Forensic analysis of container checkpoints
+Organization: CRIU
+Matched Categories: Dl, Ai
+Required Skill Set: c, python, linux, go
+----------------------------------------
+Project Title: CRIU: Add support for memfd_secret file descriptors
+Organization: CRIU
+Matched Categories: Ai
+Required Skill Set: c, python, linux, go
+----------------------------------------
+Project Title: Forensic analysis of container checkpoints
+Organization: CRIU
+Matched Categories: Ai
+Required Skill Set: c, python, linux, go
+----------------------------------------
+Project Title: Making Teuthology Friendly
+Organization: Ceph
+Matched Categories: Dl
+Required Skill Set: python, javascript, c++
+----------------------------------------
+Project Title: MariaDB Columnstore - Parquet support in cpimport - proposal - Bin Ruan
+Organization: MariaDB
+Matched Categories: Dl
+Required Skill Set: python, javascript, c/c++, perl, databases
+----------------------------------------
+Project Title: Update RocksDB to the latest upstream version
+Organization: MariaDB
+Matched Categories: Ai
+Required Skill Set: python, javascript, c/c++, perl, databases
+----------------------------------------
+Project Title: JIT compiled SQL expressions
+Organization: MariaDB
+Matched Categories: Ai
+Required Skill Set: python, javascript, c/c++, perl, databases
+----------------------------------------
+Project Title: Automate listing of members of technical steering committee
+Organization: Postman
+Matched Categories: Ml, Ai
+Required Skill Set: javascript, api, openapi, AsyncAPI, JSON Schema
+----------------------------------------
+Project Title: AsyncAPI : Introduce UI Tests and Refactoring in Website
+Organization: Postman
+Matched Categories: Ai
+Required Skill Set: javascript, api, openapi, AsyncAPI, JSON Schema
+----------------------------------------
+Project Title: Bowtie and the World of JSON Schema
+Organization: Postman
+Matched Categories: Ai
+Required Skill Set: javascript, api, openapi, AsyncAPI, JSON Schema
+----------------------------------------
+Project Title: Glee Authentication
+Organization: Postman
+Matched Categories: Ai
+Required Skill Set: javascript, api, openapi, AsyncAPI, JSON Schema
+----------------------------------------
+Project Title: GitHub OpenAPI Search
+Organization: Postman
+Matched Categories: Dl, Ai
+Required Skill Set: javascript, api, openapi, AsyncAPI, JSON Schema
+----------------------------------------
+Project Title: Add "Autofix" feature for common linting errors (w/ spectral)
+Organization: Postman
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: javascript, api, openapi, AsyncAPI, JSON Schema
+----------------------------------------
+Project Title: Improving SLIPS Performance Data Gathering
+Organization: Stratosphere Laboratory, Czech Technical University in Prague
+Matched Categories: Machine learning
+Required Skill Set: python, javascript, redis, flask, docker
+----------------------------------------
+Project Title: Website Security and Penetration Testing
+Organization: Submitty
+Matched Categories: Ai
+Required Skill Set: python, postgresql, javascript, c++, php
+----------------------------------------
+Project Title: Streamline Instructor Configuration of Automated Grading
+Organization: Submitty
+Matched Categories: Ml, Ai
+Required Skill Set: python, postgresql, javascript, c++, php
+----------------------------------------
+Project Title: Implement pgr_withPointsKSP and Add Overloads
+Organization: OSGeo (Open Source Geospatial Foundation)
+Matched Categories: Ai
+Required Skill Set: c, python, javascript, java, c++
+----------------------------------------
+Project Title: Implementation of the pgr_KSP and add all the overloads.
+Organization: OSGeo (Open Source Geospatial Foundation)
+Matched Categories: Dl, Ai
+Required Skill Set: c, python, javascript, java, c++
+----------------------------------------
+Project Title: Implementing Dijkstra’s Driving distance Function and its migration
+Organization: OSGeo (Open Source Geospatial Foundation)
+Matched Categories: Ai
+Required Skill Set: c, python, javascript, java, c++
+----------------------------------------
+Project Title: Support basic SensorThings API (STA) for istSOS
+Organization: OSGeo (Open Source Geospatial Foundation)
+Matched Categories: Ai
+Required Skill Set: c, python, javascript, java, c++
+----------------------------------------
+Project Title: Getting ready with ZOO-Project for the OGC Compliance Testing.
+Organization: OSGeo (Open Source Geospatial Foundation)
+Matched Categories: Dl, Ai
+Required Skill Set: c, python, javascript, java, c++
+----------------------------------------
+Project Title: Support basic Sensor Things Api (STA) in istSOS
+Organization: OSGeo (Open Source Geospatial Foundation)
+Matched Categories: Ai
+Required Skill Set: c, python, javascript, java, c++
+----------------------------------------
+Project Title: Improving Parameters and Standardizing Results in pgr_withPointsDD Function for pgRouting
+Organization: OSGeo (Open Source Geospatial Foundation)
+Matched Categories: Ai
+Required Skill Set: c, python, javascript, java, c++
+----------------------------------------
+Project Title: Turn All References Blue (TARB)
+Organization: Internet Archive
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, javascript, go, elasticsearch, hadoop
+----------------------------------------
+Project Title: Democratizing Government Documents: A Comprehensive System for Access, Discovery, and Analysis
+Organization: Internet Archive
+Matched Categories: Dl, Ai
+Required Skill Set: python, javascript, go, elasticsearch, hadoop
+----------------------------------------
+Project Title: Integrating libcamera into OpenCV
+Organization: libcamera
+Matched Categories: Ai
+Required Skill Set: c/c++, linux kernel, qt5, gstreamer, v4l2
+----------------------------------------
+Project Title: Adding UVC hardware timestamp support
+Organization: libcamera
+Matched Categories: Dl, Ai
+Required Skill Set: c/c++, linux kernel, qt5, gstreamer, v4l2
+----------------------------------------
+Project Title: Non-rigid Iterative Closest Point
+Organization: CGAL Project
+Matched Categories: Dl
+Required Skill Set: c++, qt
+----------------------------------------
+Project Title: Demonstrating 2D Arrangements Embedded on the Sphere
+Organization: CGAL Project
+Matched Categories: Ai
+Required Skill Set: c++, qt
+----------------------------------------
+Project Title: Continous-Time Collision Detection for CGAL
+Organization: CGAL Project
+Matched Categories: Dl, Ai
+Required Skill Set: c++, qt
+----------------------------------------
+Project Title: Polygon repair
+Organization: CGAL Project
+Matched Categories: Dl, Ai
+Required Skill Set: c++, qt
+----------------------------------------
+Project Title: Constraint-based Point Set Denoising
+Organization: CGAL Project
+Matched Categories: Ai
+Required Skill Set: c++, qt
+----------------------------------------
+Project Title: ZAP: Browser Recorder
+Organization: OWASP Foundation
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: CRS #3: WAF Performance Testing Framework
+Organization: OWASP Foundation
+Matched Categories: Dl
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: OWTF Typescript Migration and  Web Interface Enhancement.
+Organization: OWASP Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: Companion Guide Tech Stack
+Organization: OWASP Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: Deployment Of OWTF
+Organization: OWASP Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: DSOMM
+Organization: OWASP Foundation
+Matched Categories: Ml, Ai
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: Hacking the Blockchain: Building Web3 Challenges for OWASP Juice Shop
+Organization: OWASP Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: Implementing RateLimit Plugin for Coraza WAF
+Organization: OWASP Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: Bug Logging Tool
+Organization: OWASP Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: Postman Add-on for ZAP
+Organization: OWASP Foundation
+Matched Categories: Ai
+Required Skill Set: python, javascript, java, ZAP, Juice Shop
+----------------------------------------
+Project Title: Sand-Boxed Scanner Application Framework
+Organization: The Linux Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, c++, cups, ipp
+----------------------------------------
+Project Title: Perf Data Converter
+Organization: The Linux Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, c++, cups, ipp
+----------------------------------------
+Project Title: kworkflow: Implementing lore.kernel.org interface
+Organization: The Linux Foundation
+Matched Categories: Dl, Ai
+Required Skill Set: c, linux, c++, cups, ipp
+----------------------------------------
+Project Title: Adding support for the new functionality of IPP Everywhere 2.x to libcupsfilters and CPDB
+Organization: The Linux Foundation
+Matched Categories: Dl, Ai
+Required Skill Set: c, linux, c++, cups, ipp
+----------------------------------------
+Project Title: OpenPrinting : CPDB support for application's print dialogs: Firefox, Chromium, LibreOffice
+Organization: The Linux Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, c++, cups, ipp
+----------------------------------------
+Project Title: AGL @ Linux Foundation | GSoC 2023 | Enhance Speech Recognition
+Organization: The Linux Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, c++, cups, ipp
+----------------------------------------
+Project Title: GNOME Control Center: List and handle IPP print services for the New Architecture
+Organization: The Linux Foundation
+Matched Categories: Dl, Ai
+Required Skill Set: c, linux, c++, cups, ipp
+----------------------------------------
+Project Title: Continuous Integration: Test Programs for libcupsfilters, libpappl-retrofit, libppd, CPDB, CPDB Libs
+Organization: The Linux Foundation
+Matched Categories: Ai
+Required Skill Set: c, linux, c++, cups, ipp
+----------------------------------------
+Project Title: Keploy Typescript/Javascript SDK
+Organization: Keploy
+Matched Categories: Ml, Ai
+Required Skill Set: java, golang, node, MERN, epbf
+----------------------------------------
+Project Title: Keploy CLI Refactoring
+Organization: Keploy
+Matched Categories: Ai
+Required Skill Set: java, golang, node, MERN, epbf
+----------------------------------------
+Project Title: Kubevirt Seccomp Profile Generation
+Organization: KubeVirt
+Matched Categories: Ai
+Required Skill Set: golang, grpc
+----------------------------------------
+Project Title: Improve CI/CD for MetaCall Core MacOS
+Organization: MetaCall
+Matched Categories: Ai
+Required Skill Set: python, c++, rust, nodejs, docker
+----------------------------------------
+Project Title: LambdaEase
+Organization: MetaCall
+Matched Categories: Ai
+Required Skill Set: python, c++, rust, nodejs, docker
+----------------------------------------
+Project Title: Improve CI/CD for MetaCall Core Windows
+Organization: MetaCall
+Matched Categories: Ai
+Required Skill Set: python, c++, rust, nodejs, docker
+----------------------------------------
+Project Title: FaaS TypeScript Reimplementation
+Organization: MetaCall
+Matched Categories: Ai
+Required Skill Set: python, c++, rust, nodejs, docker
+----------------------------------------
+Project Title: Support importing Excel and JSON files
+Organization: Mathesar
+Matched Categories: Ai
+Required Skill Set: python, postgresql, javascript, django, svelte
+----------------------------------------
+Project Title: Add More Summarization Functions
+Organization: Mathesar
+Matched Categories: Ai
+Required Skill Set: python, postgresql, javascript, django, svelte
+----------------------------------------
+Project Title: IUNS-3 5G NR: Improving the Usability of ns-3's 5G NR Module
+Organization: The ns-3 Network Simulator Project
+Matched Categories: Ai
+Required Skill Set: python, django, c++
+----------------------------------------
+Project Title: ns3-ai enhancements
+Organization: The ns-3 Network Simulator Project
+Matched Categories: Ml, Ai
+Required Skill Set: python, django, c++
+----------------------------------------
+Project Title: Improving the Text Tool
+Organization: GNU Image Manipulation Program
+Matched Categories: Ai
+Required Skill Set: c, GEGL
+----------------------------------------
+Project Title: Auto-growing layers
+Organization: GNU Image Manipulation Program
+Matched Categories: Ai
+Required Skill Set: c, GEGL
+----------------------------------------
+Project Title: Replace GBridge in BeagleConnect
+Organization: BeagleBoard.org
+Matched Categories: Ai
+Required Skill Set: linux, fpga, risc-v, dsp, Zephyr RTOS
+----------------------------------------
+Project Title: Building an LLVM Backend for PRU
+Organization: BeagleBoard.org
+Matched Categories: Ai
+Required Skill Set: linux, fpga, risc-v, dsp, Zephyr RTOS
+----------------------------------------
+Project Title: Zephyr on R5/M4F
+Organization: BeagleBoard.org
+Matched Categories: Dl, Ai
+Required Skill Set: linux, fpga, risc-v, dsp, Zephyr RTOS
+----------------------------------------
+Project Title: OpenGLES Acceleration for DL
+Organization: BeagleBoard.org
+Matched Categories: Machine learning, Deep learning, Dl, Ai
+Required Skill Set: linux, fpga, risc-v, dsp, Zephyr RTOS
+----------------------------------------
+Project Title: [Mpi4py in DaCe] Add support for Mpi4py in DaCe
+Organization: Scalable Parallel Computing Laboratory
+Matched Categories: Ai
+Required Skill Set: python, c++, mpi, aws, Serverless
+----------------------------------------
+Project Title: Improvements in the DrTest tool
+Organization: Pharo Consortium
+Matched Categories: Machine learning, Ai
+Required Skill Set: git, smalltalk, roassal, pharo, SUnit
+----------------------------------------
+Project Title: Complex network library on top of PharoAI graph library
+Organization: Pharo Consortium
+Matched Categories: Machine learning, Ai
+Required Skill Set: git, smalltalk, roassal, pharo, SUnit
+----------------------------------------
+Project Title: Pharo-to-C VM Transpiler
+Organization: Pharo Consortium
+Matched Categories: Machine learning
+Required Skill Set: git, smalltalk, roassal, pharo, SUnit
+----------------------------------------
+Project Title: DataFrame Improvements
+Organization: Pharo Consortium
+Matched Categories: Machine learning, Ai
+Required Skill Set: git, smalltalk, roassal, pharo, SUnit
+----------------------------------------
+Project Title: Chart library
+Organization: Pharo Consortium
+Matched Categories: Machine learning
+Required Skill Set: git, smalltalk, roassal, pharo, SUnit
+----------------------------------------
+Project Title: Graph libraries Integration and redesign
+Organization: Pharo Consortium
+Matched Categories: Machine learning, Ai
+Required Skill Set: git, smalltalk, roassal, pharo, SUnit
+----------------------------------------
+Project Title: Improving OpenPGP encryption experience in LibreOffice
+Organization: LibreOffice
+Matched Categories: Ai
+Required Skill Set: python, java, c++
+----------------------------------------
+Project Title: Proposal for selecting tests to run on gerrit patches based on machine learning
+Organization: LibreOffice
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, java, c++
+----------------------------------------
+Project Title: Search Field in Options
+Organization: LibreOffice
+Matched Categories: Dl, Ai
+Required Skill Set: python, java, c++
+----------------------------------------
+Project Title: Extending gcc -fanalyzer C++ support for self-analysis
+Organization: GNU Compiler Collection (GCC)
+Matched Categories: Ai
+Required Skill Set: c/c++, gnu make, gnu autotools
+----------------------------------------
+Project Title: GCC static analyzer plugin for CPython extension modules
+Organization: GNU Compiler Collection (GCC)
+Matched Categories: Dl, Ai
+Required Skill Set: c/c++, gnu make, gnu autotools
+----------------------------------------
+Project Title: C++: Implement compiler built-ins for the standard library traits
+Organization: GNU Compiler Collection (GCC)
+Matched Categories: Ai
+Required Skill Set: c/c++, gnu make, gnu autotools
+----------------------------------------
+Project Title: Improving user errors & Error Code Support for GCC Rust Frontend
+Organization: GNU Compiler Collection (GCC)
+Matched Categories: Ai
+Required Skill Set: c/c++, gnu make, gnu autotools
+----------------------------------------
+Project Title: Unicode Support for GCC Rust Frontend
+Organization: GNU Compiler Collection (GCC)
+Matched Categories: Ai
+Required Skill Set: c/c++, gnu make, gnu autotools
+----------------------------------------
+Project Title: Bypass assembler when generating LTO object files
+Organization: GNU Compiler Collection (GCC)
+Matched Categories: Ai
+Required Skill Set: c/c++, gnu make, gnu autotools
+----------------------------------------
+Project Title: AFL-style UI: Add AFL-style UI to the TUI monitor
+Organization: AFLplusplus
+Matched Categories: Ai
+Required Skill Set: llvm, rust, fuzzing, qemu
+----------------------------------------
+Project Title: Fuzzer Template Generator: abstracting complexity to produce knowledge.
+Organization: AFLplusplus
+Matched Categories: Dl, Ai
+Required Skill Set: llvm, rust, fuzzing, qemu
+----------------------------------------
+Project Title: Interactive Link Visualizer for XWiki
+Organization: XWiki
+Matched Categories: Web development, Ml, Ai
+Required Skill Set: javascript, java, html5, css3, velocity
+----------------------------------------
+Project Title: OSAVC : Technical Documentation
+Organization: UC OSPO
+Matched Categories: Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: High Fidelity simulation using Unreal engine
+Organization: UC OSPO
+Matched Categories: Ai, Algorithm design
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: [ScaleBugs] ScaleBugs: Reproducible Scalability Bugs
+Organization: UC OSPO
+Matched Categories: Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: Update OpenROAD Documentation and Tutorials
+Organization: UC OSPO
+Matched Categories: Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: [PolyPhy] Interactive Exploration of High-dimensional Datasets with PolyPhy and Polyglot
+Organization: UC OSPO
+Matched Categories: Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: Advancing Reproducible Science through Open Source Laboratory Protocols as Software
+Organization: UC OSPO
+Matched Categories: Dl, Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: OpenRAM Layout verses Schematic (LVS) visualization
+Organization: UC OSPO
+Matched Categories: Ml, Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: [SUSOSP] Increasing the Reach of Open Source among High-Schoolers and Teenagers
+Organization: UC OSPO
+Matched Categories: Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: [PolyPhy] Polyphorm / PolyPhy - PolyPhy infrastructure engineering and practices
+Organization: UC OSPO
+Matched Categories: Dl, Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: Tensor Execution engine on GPU
+Organization: UC OSPO
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: Enhancing and Validating LiveHD's Power Modeling Flow
+Organization: UC OSPO
+Matched Categories: Dl, Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: ScaleBugs: Reproducible Scalability Bugs
+Organization: UC OSPO
+Matched Categories: Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: DirtViz 2.0 - A web-based dataviz tool for sensor networks
+Organization: UC OSPO
+Matched Categories: Ai
+Required Skill Set: python, c/c++, visualization, VLSI, ros/gazebo
+----------------------------------------
+Project Title: More Sparse Index Integrations
+Organization: Git
+Matched Categories: Ai
+Required Skill Set: shell script, git, c language
+----------------------------------------
+Project Title: Better Faust on the Web
+Organization: GRAME
+Matched Categories: Ai
+Required Skill Set: c, python, javascript, c++, typescript
+----------------------------------------
+Project Title: Automatic Differentiation in the Faust Compiler
+Organization: GRAME
+Matched Categories: Machine learning, Ai
+Required Skill Set: c, python, javascript, c++, typescript
+----------------------------------------
+Project Title: Implement a proper testing framework (rpmlint)
+Organization: openSUSE Project
+Matched Categories: Ml, Ai
+Required Skill Set: python, ruby, perl, rust, reactjs javascript
+----------------------------------------
+Project Title: Analytics Edge Ecosystem Workloads
+Organization: openSUSE Project
+Matched Categories: Ml, Ai
+Required Skill Set: python, ruby, perl, rust, reactjs javascript
+----------------------------------------
+Project Title: Improve Security Auditing in Uyuni by Incorporating OVAL Data
+Organization: openSUSE Project
+Matched Categories: Ml, Ai
+Required Skill Set: python, ruby, perl, rust, reactjs javascript
+----------------------------------------
+Project Title: Analytics Edge Ecosystem Workloads
+Organization: openSUSE Project
+Matched Categories: Ml, Ai
+Required Skill Set: python, ruby, perl, rust, reactjs javascript
+----------------------------------------
+Project Title: Analytics Edge Ecosystem Workloads - Rancher
+Organization: openSUSE Project
+Matched Categories: Machine learning, Ml, Ai
+Required Skill Set: python, ruby, perl, rust, reactjs javascript
+----------------------------------------
+Project Title: Accessibility Improvement for Uyuni
+Organization: openSUSE Project
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: python, ruby, perl, rust, reactjs javascript
+----------------------------------------
+Project Title: Implementing an out-of-band identity verification system for Kanidm
+Organization: openSUSE Project
+Matched Categories: Ml, Ai
+Required Skill Set: python, ruby, perl, rust, reactjs javascript
+----------------------------------------
+Project Title: Providing a library for determining key length security
+Organization: openSUSE Project
+Matched Categories: Ml, Ai
+Required Skill Set: python, ruby, perl, rust, reactjs javascript
+----------------------------------------
+Project Title: Dynamic notification of whether a component is implemented in iOS
+Organization: MIT App Inventor
+Matched Categories: Ai
+Required Skill Set: javascript, java, gwt, swift
+----------------------------------------
+Project Title: Project Properties Dialog
+Organization: MIT App Inventor
+Matched Categories: Ai
+Required Skill Set: javascript, java, gwt, swift
+----------------------------------------
+Project Title: Search integration with Blockly editor
+Organization: MIT App Inventor
+Matched Categories: Ai
+Required Skill Set: javascript, java, gwt, swift
+----------------------------------------
+Project Title: iOS versions of Android components
+Organization: MIT App Inventor
+Matched Categories: App development, Ai
+Required Skill Set: javascript, java, gwt, swift
+----------------------------------------
+Project Title: GWT Unit Testing
+Organization: MIT App Inventor
+Matched Categories: Ai
+Required Skill Set: javascript, java, gwt, swift
+----------------------------------------
+Project Title: Node preview in the shader editor
+Organization: Blender Foundation
+Matched Categories: Ai
+Required Skill Set: c, python, opengl, c++, vulkan
+----------------------------------------
+Project Title: Improve Distributed Rendering & Task Execution under Flamenco.
+Organization: Blender Foundation
+Matched Categories: Ai
+Required Skill Set: c, python, opengl, c++, vulkan
+----------------------------------------
+Project Title: UV Editor Improvements
+Organization: Blender Foundation
+Matched Categories: Ai
+Required Skill Set: c, python, opengl, c++, vulkan
+----------------------------------------
+Project Title: Outliner Tree Element Refactoring
+Organization: Blender Foundation
+Matched Categories: Ai
+Required Skill Set: c, python, opengl, c++, vulkan
+----------------------------------------
+Project Title: Semantic search in video datasets
+Organization: Red Hen Lab
+Matched Categories: Machine learning, Ai, Artificial intelligence
+Required Skill Set: python, machine learning, computer vision, nlp, data science
+----------------------------------------
+Project Title: Extraction of Gesture Features
+Organization: Red Hen Lab
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, machine learning, computer vision, nlp, data science
+----------------------------------------
+Project Title: Multi-modal Stance Detection on Television News
+Organization: Red Hen Lab
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, machine learning, computer vision, nlp, data science
+----------------------------------------
+Project Title: Red Hen Anonymizer
+Organization: Red Hen Lab
+Matched Categories: Machine learning, Deep learning, Dl, Ai
+Required Skill Set: python, machine learning, computer vision, nlp, data science
+----------------------------------------
+Project Title: Classification of body-keypose trajectories of gesture co-occurring with time expressions using GNNs
+Organization: Red Hen Lab
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, machine learning, computer vision, nlp, data science
+----------------------------------------
+Project Title: Web Components for discovering and using scientific software in the Cloud
+Organization: Global Alliance for Genomics and Health
+Matched Categories: Ai
+Required Skill Set: python, postgresql, java, react, rust
+----------------------------------------
+Project Title: Implementation of the Sequence collection specification using the EVA contig alias backend
+Organization: Global Alliance for Genomics and Health
+Matched Categories: Ai
+Required Skill Set: python, postgresql, java, react, rust
+----------------------------------------
+Project Title: Dashboard Web Components (React, Vue etc) for Workflow and Task Runs
+Organization: Global Alliance for Genomics and Health
+Matched Categories: Dl
+Required Skill Set: python, postgresql, java, react, rust
+----------------------------------------
+Project Title: Implementing Phenopackets in a Variant Discovery Pipeline
+Organization: Global Alliance for Genomics and Health
+Matched Categories: Ai
+Required Skill Set: python, postgresql, java, react, rust
+----------------------------------------
+Project Title: Common compliance testing framework for every OpenAPI specification
+Organization: Global Alliance for Genomics and Health
+Matched Categories: Ml, Ai
+Required Skill Set: python, postgresql, java, react, rust
+----------------------------------------
+Project Title: Creating a reproducible VRS mapping and validation library for MaveDB
+Organization: Global Alliance for Genomics and Health
+Matched Categories: Ai
+Required Skill Set: python, postgresql, java, react, rust
+----------------------------------------
+Project Title: fMRI Support to InVesalius
+Organization: Invesalius
+Matched Categories: Dl, Ai
+Required Skill Set: python, cython, numpy, dicom, Vtk
+----------------------------------------
+Project Title: Add PACS Communication
+Organization: Invesalius
+Matched Categories: Dl, Ai
+Required Skill Set: python, cython, numpy, dicom, Vtk
+----------------------------------------
+Project Title: Optimize omegaUp.com for Mobile and Accounts for Children
+Organization: omegaUp
+Matched Categories: Dl
+Required Skill Set: python, mysql, php, typescript, vue.js
+----------------------------------------
+Project Title: Modernizing OmegaUp: A Proposal for Revamped UI/UX and Web Design
+Organization: omegaUp
+Matched Categories: Dl
+Required Skill Set: python, mysql, php, typescript, vue.js
+----------------------------------------
+Project Title: Cypress Migration
+Organization: omegaUp
+Matched Categories: Ai
+Required Skill Set: python, mysql, php, typescript, vue.js
+----------------------------------------
+Project Title: Vintage Platform Audio Emulation Library
+Organization: Purr Data
+Matched Categories: Ml
+Required Skill Set: c, javascript, html5, Emscripten
+----------------------------------------
+Project Title: Autosave Feature
+Organization: Purr Data
+Matched Categories: Ml, Ai
+Required Skill Set: c, javascript, html5, Emscripten
+----------------------------------------
+Project Title: [PyBaMM] - Documentation - Agriya Khetarpal
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Ranking system for AiiDA plugin registry
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Dockerizing & Simplifying PyBaMM's Installation
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Adding structured Lagrangian support to CVXPY
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Modernization of the conda-forge.org website
+Organization: NumFOCUS
+Matched Categories: Dl, Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Open Science Labs-Improve Scientific Python Cookiecutter Project
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: NumFocus & SciML, PDEs on Graphs
+Organization: NumFOCUS
+Matched Categories: Ml
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Expand support for spatial models in PyMC
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Better tools to interpret complex Bambi regression models
+Organization: NumFOCUS
+Matched Categories: Dl, Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: nx_parallel: a parallel backend for NetworkX + nx-guides Contributor Guide and Traversal Notebook
+Organization: NumFOCUS
+Matched Categories: Machine learning, Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: SciML: Integrating PubChem Closely into Catalyst and SciML
+Organization: NumFOCUS
+Matched Categories: Ml
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Taskflow: Creating Parallel Algorithm Primitives
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Adaptive MIRK BVP solvers
+Organization: NumFOCUS
+Matched Categories: Ml, Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: PyLops: MPI backend for distributed inverse problems
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: [PySAL - spopt Development] P-Median Model with Near-Far Cost Allocation: Guided by Tobler's Law
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Extending the data structures and algorithms along with providing C++ backend.
+Organization: NumFOCUS
+Matched Categories: Dl, Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Data Retriever: Tree health and mortality from NEON data
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Benchmark tooling for common models and operations
+Organization: NumFOCUS
+Matched Categories: Deep learning, Ml, Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Boosting canonicalization performance by replacing N-dimensional sparse tensor representation
+Organization: NumFOCUS
+Matched Categories: Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Visualization with QuTiP
+Organization: NumFOCUS
+Matched Categories: Dl, Ai
+Required Skill Set: python, c++, r, julia
+----------------------------------------
+Project Title: Improvements for ROS2 Support for Ardupilot
+Organization: ArduPilot
+Matched Categories: Dl, Ai
+Required Skill Set: python, lua, c++, pixhawk
+----------------------------------------
+Project Title: Camera and Gimbal enhancements
+Organization: ArduPilot
+Matched Categories: Ai
+Required Skill Set: python, lua, c++, pixhawk
+----------------------------------------
+Project Title: MultiCopter Swarm Avoidance
+Organization: ArduPilot
+Matched Categories: Ai
+Required Skill Set: python, lua, c++, pixhawk
+----------------------------------------
+Project Title: IMPROVING MAIL INTEGRATION IN KALENDAR
+Organization: KDE Community
+Matched Categories: Ml, Ai
+Required Skill Set: c++, qt, qml, data structures
+----------------------------------------
+Project Title: Implement calendar availability
+Organization: KDE Community
+Matched Categories: Ml, Ai
+Required Skill Set: c++, qt, qml, data structures
+----------------------------------------
+Project Title: MEASURING ENERGY CONSUMPTION USING REMOTE LAB
+Organization: KDE Community
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: c++, qt, qml, data structures
+----------------------------------------
+Project Title: Adding moderation tool in Tokodon project under KDE
+Organization: KDE Community
+Matched Categories: Ml, Ai
+Required Skill Set: c++, qt, qml, data structures
+----------------------------------------
+Project Title: Okular - Improve Okular For Android
+Organization: KDE Community
+Matched Categories: Ml, Ai
+Required Skill Set: c++, qt, qml, data structures
+----------------------------------------
+Project Title: Improving the Bundle Creator
+Organization: KDE Community
+Matched Categories: Ml, Dl, Ai
+Required Skill Set: c++, qt, qml, data structures
+----------------------------------------
+Project Title: Add Automatic Tags Assignment Tools and Improve Face Recognition Engine for digiKam
+Organization: KDE Community
+Matched Categories: Ml, Deep learning
+Required Skill Set: c++, qt, qml, data structures
+----------------------------------------
+Project Title: hpxMP: HPX threading system for LLVM OpenMP
+Organization: Ste||ar group
+Matched Categories: Ai
+Required Skill Set: c++, hpc
+----------------------------------------
+Project Title: OpenCV IDEA: Lightweight Optical Flow Model
+Organization: OpenCV
+Matched Categories: Deep learning, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: Realtime object tracking models
+Organization: OpenCV
+Matched Categories: Deep learning, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: Realtime object tracking models
+Organization: OpenCV
+Matched Categories: Deep learning, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: A Pipeline for NeRF Experimentation and Visualization
+Organization: OpenCV
+Matched Categories: Deep learning, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: OpenCX: Extending OpenCV with NeRFs and LLMs
+Organization: OpenCV
+Matched Categories: Deep learning, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: Multi-camera calibration part 2
+Organization: OpenCV
+Matched Categories: Deep learning, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: IDEA: Realtime object tracking models
+Organization: OpenCV
+Matched Categories: Deep learning, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: GSoC Project Proposal: IDEA3 - Simple triangle rendering
+Organization: OpenCV
+Matched Categories: Deep learning, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: Unlocking the Full Potential of OpenCV with G-API and Python
+Organization: OpenCV
+Matched Categories: Deep learning, Ml, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: Point Cloud Compression
+Organization: OpenCV
+Matched Categories: Deep learning, Ai
+Required Skill Set: python, c++, deep learning, ai
+----------------------------------------
+Project Title: Activation functions and Pooling methods
+Organization: mlpack
+Matched Categories: Machine learning, Dl, Deep learning, Ai, Ml
+Required Skill Set: c++, C++ template metaprogramming
+----------------------------------------
+Project Title: Enhance CMA-ES
+Organization: mlpack
+Matched Categories: Machine learning, Deep learning, Ai
+Required Skill Set: c++, C++ template metaprogramming
+----------------------------------------
+Project Title: Expanding Reinforcement Learning in mlpack: DDPG and TD3 Agents Integration
+Organization: mlpack
+Matched Categories: Machine learning, Deep learning, Ml, Ai
+Required Skill Set: c++, C++ template metaprogramming
+----------------------------------------
